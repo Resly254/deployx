@@ -42,4 +42,4 @@ jobs:
           push: true
           tags: |
             thangicia/sampleproject:deployx-api-latest
-            thangicia/sampleproject:deployx-api-${{ github.sha }}
+            
